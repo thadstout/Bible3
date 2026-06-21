@@ -1,0 +1,14 @@
+{
+  "name": "bible-3-0",
+  "version": "3.0.0",
+  "description": "Bible 3.0 - Scripture-only KJV Bible answer app for Netlify",
+  "main": "index.html",
+  "scripts": {
+    "start": "netlify dev",
+    "test": "node -e \"console.log('Bible 3.0 ready')\""
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}

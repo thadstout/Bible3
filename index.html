@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bible 3.0</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">✚ Bible 3.0</div>
+    <nav>
+      <a href="#ask">Ask</a>
+      <a href="#tests">Tests</a>
+      <a href="#constitution">Constitution</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="heroText">
+        <h1>Ask. Seek. Find.</h1>
+        <p>Bible answers from the King James Bible only. No commentaries. No outside authority. Scripture first, Scripture last.</p>
+      </div>
+    </section>
+
+    <section id="tests" class="card grid">
+      <button id="healthBtn">Test Netlify Function</button>
+      <button id="aiBtn">Test OpenAI Key</button>
+      <button id="searchBtn">Test Bible Search</button>
+      <div id="testOutput" class="output small">Use these tests first if answers do not work.</div>
+    </section>
+
+    <section id="ask" class="card">
+      <h2>Ask a Bible Question</h2>
+      <form id="questionForm">
+        <textarea id="question" placeholder="Example: What does the Bible say about salvation?" required></textarea>
+        <button type="submit">Ask</button>
+      </form>
+      <div id="answerOutput" class="output">Your answer will appear here.</div>
+    </section>
+
+    <section id="constitution" class="card">
+      <h2>Bible 3.0 Constitution</h2>
+      <ol>
+        <li>The King James Bible is the authority for answers in this app.</li>
+        <li>Scripture interprets Scripture.</li>
+        <li>Go where the Bible goes and stop where the Bible stops.</li>
+        <li>Clear Scripture gives clear answers; silence does not create a command.</li>
+        <li>Answers should be truthful, gracious, and supported with Scripture.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>Bible 3.0 • Built for Netlify Functions</footer>
+  <script src="app.js"></script>
+</body>
+</html>
